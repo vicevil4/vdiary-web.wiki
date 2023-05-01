@@ -1,3 +1,5 @@
+### 웹 프로젝트 만들기
+
 [NextJS Getting Started](https://nextjs.org/docs)를 참고하여 아래와 같이 웹 프로젝트를 생성한다.
 
 ```shell
@@ -41,4 +43,10 @@ added 326 packages, and audited 327 packages in 18s
 found 0 vulnerabilities
 Initialized a git repository.
 ```
+
+### Firebase 프로젝트 만들기
+
+[Firebase Console](https://console.firebase.google.com)에서 `vdiary-web` 프로젝트를 생성한다.
+
+생성한 프로젝트 링크는 [Firebase vdiary-web](https://console.firebase.google.com/project/vdiary-web/overview)이다.
 
