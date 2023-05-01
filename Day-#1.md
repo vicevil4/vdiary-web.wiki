@@ -50,3 +50,13 @@ Initialized a git repository.
 
 생성한 프로젝트 링크는 [Firebase vdiary-web](https://console.firebase.google.com/project/vdiary-web/overview)이다.
 
+차후 Firebase Hosting을 위해 아래와 같이 도구를 설치한다.
+
+```shell
+$ npm install -g firebase-tools
+```
+
+`firebase init` 명령을 통해 초기화를 진행해야 하나, NextJS 빌드 등의 학습 선행이 필요하므로 다음에 진행하도록 한다.
+
+
+
